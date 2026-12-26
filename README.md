@@ -6,7 +6,7 @@ I help growing businesses add AI to the software and processes they already have
 
 I bring **12+ years** of enterprise software experience in **supply chain, banking and healthcare**, and I have led teams of up to **26 engineers**.
 
-🌐 [rajuvishwakarma.com](https://www.rajuvishwakarma.com) · 💼 [LinkedIn](https://www.linkedin.com/in/raju-vishwakarma-8945aa59/) · ✉ [vraju9896@gmail.com](mailto:vraju9896@gmail.com)
+🌐 [Portfolio](https://rajuvishwakarma.vragini9896.workers.dev/) · 💼 [LinkedIn](https://www.linkedin.com/in/raju-vishwakarma-8945aa59/) · ✉ [vraju9896@gmail.com](mailto:vraju9896@gmail.com)
 
 ---
 
@@ -34,7 +34,7 @@ Built for an enterprise supply chain platform and connected to it through REST A
 
 ## 🧪 Building now
 
-**Loan Application Agent** (in progress): a multi-agent system for reviewing retail loan applications. A supervisor agent coordinates document, KYC, income and policy agents, and a loan officer makes the final decision. [See the architecture](https://www.rajuvishwakarma.com)
+**Loan Application Agent** (in progress): a multi-agent system for reviewing retail loan applications. A supervisor agent coordinates document, KYC, income and policy agents, and a loan officer makes the final decision. [See the architecture](https://rajuvishwakarma.vragini9896.workers.dev/)
 
 ## 🛠 Tech stack
 
