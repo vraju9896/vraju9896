@@ -6,7 +6,7 @@ I help growing businesses add AI to the software and processes they already have
 
 I bring **12+ years** of enterprise software experience in **supply chain, banking and healthcare**, and I have led teams of up to **26 engineers**.
 
-🌐 [rajuvishwakarma.com](https://www.rajuvishwakarma.com) · 💼 [LinkedIn](https://www.linkedin.com/in/rajuvishwakarma) · ✉ [vrajss896@gmail.com](mailto:vrajss896@gmail.com)
+🌐 [rajuvishwakarma.com](https://www.rajuvishwakarma.com) · 💼 [LinkedIn](https://www.linkedin.com/in/raju-vishwakarma-8945aa59/) · ✉ [vrajss896@gmail.com](mailto:vrajss896@gmail.com)
 
 ---
 
@@ -53,4 +53,4 @@ Built for an enterprise supply chain platform and connected to it through REST A
 
 ---
 
-💬 **Have a manual process you'd like AI to handle?** Tell me about it by [email](mailto:vrajss896@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/rajuvishwakarma).
+💬 **Have a manual process you'd like AI to handle?** Tell me about it by [email](mailto:vrajss896@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/raju-vishwakarma-8945aa59/).
